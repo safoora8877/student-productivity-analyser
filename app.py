@@ -4,13 +4,14 @@ import numpy as np
 import pickle
 import shap
 import matplotlib.pyplot as plt
+import os
 
 # -------------------------------
 # Cache model loading
 # -------------------------------
 @st.cache_resource
 def load_model():
-    with open("D:/LUMS internship/ML_deployment/student_productivity_model/final_model.sav", "rb") as f:
+    with open("final_model.sav", "rb") as f:
         model = pickle.load(f)
     return model
 
